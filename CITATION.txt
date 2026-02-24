@@ -1,0 +1,27 @@
+Please cite this work as:
+
+Spirenkov M. (2026). TQH-512: Torsion-Quantum Hybrid Post-Quantum Cipher. 
+IACR Cryptology ePrint Archive, Paper 2026/XXX. 
+https://eprint.iacr.org/2026/XXX
+
+Zenodo preprint (under review):
+Spirenkov M. (2026). TQH-512: Torsion-Quantum Hybrid Post-Quantum Cipher 
+(Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+
+BibTeX:
+@misc{spirenkov2026tqh512,
+  author = {Spirenkov, Mikhail},
+  title = {TQH-512: Torsion-Quantum Hybrid Post-Quantum Cipher},
+  year = {2026},
+  howpublished = {IACR Cryptology ePrint Archive, Paper 2026/XXX},
+  note = {\url{https://eprint.iacr.org/2026/XXX}}
+}
+
+@software{spirenkov2026zenodo,
+  author = {Spirenkov, Mikhail},
+  title = {TQH-512: Torsion-Quantum Hybrid Post-Quantum Cipher},
+  year = {2026},
+  publisher = {Zenodo},
+  version = {1.0.0},
+  doi = {10.5281/zenodo.XXXXXXX}
+}

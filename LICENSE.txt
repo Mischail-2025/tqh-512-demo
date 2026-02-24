@@ -1,0 +1,17 @@
+Copyright (c) 2026 Mikhail Spirenkov. ALL RIGHTS RESERVED.
+
+This repository contains demonstration materials for the TQH-512 cryptographic 
+algorithm. The full implementation is proprietary and NOT open source.
+
+Any use of the technology described herein, including but not limited to 
+implementation, modification, distribution, or commercial exploitation, 
+requires explicit written permission from the copyright holder.
+
+For academic and research purposes, you may:
+- View and study the materials in this repository
+- Verify the test vectors against your own implementation
+- Cite the published work in your research
+
+For commercial licensing inquiries, contact: apostle0427@gmail.com
+
+NO WARRANTIES: These materials are provided "AS IS" without warranty of any kind.
